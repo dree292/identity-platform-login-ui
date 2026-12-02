@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.30.1](https://github.com/canonical/identity-platform-login-ui/compare/v0.30.0...v0.30.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update google.golang.org/genproto/googleapis/rpc digest to 22e8acf ([cadfbed](https://github.com/canonical/identity-platform-login-ui/commit/cadfbedc98133f89c27b5f1562e931ba622dfacb))
+* **deps:** update google.golang.org/genproto/googleapis/rpc digest to 22e8acf ([#1060](https://github.com/canonical/identity-platform-login-ui/issues/1060)) ([301987b](https://github.com/canonical/identity-platform-login-ui/commit/301987b1e92be978005b056fc1eb47bf28186ebb))
+* **deps:** update module golang.org/x/net to v0.62.0 ([eedbe83](https://github.com/canonical/identity-platform-login-ui/commit/eedbe833ef91220b2efe3e1dda8a5c4151b2eff6))
+* **deps:** update module golang.org/x/net to v0.62.0 ([#1057](https://github.com/canonical/identity-platform-login-ui/issues/1057)) ([b0dda9f](https://github.com/canonical/identity-platform-login-ui/commit/b0dda9f679f501fab34c17a8be8e033e96f6e424))
+
 ## [0.30.0](https://github.com/canonical/identity-platform-login-ui/compare/v0.29.1...v0.30.0) (2026-12-02)
 
 
